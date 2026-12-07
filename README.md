@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download für Windows und Mac</b></a> ·
+  <a href="https://github.com/tobimachtdas/mosaik-studio/releases/latest"><b>Download für Windows und Mac</b></a> ·
   <a href="https://www.youtube.com/@tobimachtdas">YouTube: Tobimachtdas</a>
 </p>
 
@@ -52,11 +52,11 @@ Mosaik Studio läuft vollständig auf deinem Rechner. Fotos, Gesichtserkennung u
 
 ## Download und Start
 
-Die fertigen Dateien findest du unter [Releases](../../releases/latest).
+Die fertigen Dateien findest du unter [Releases](https://github.com/tobimachtdas/mosaik-studio/releases/latest).
 
 ### Windows 10 und 11
 
-1. `Mosaik-Studio-Windows.zip` herunterladen und entpacken.
+1. [Mosaik-Studio-Windows.zip](https://github.com/tobimachtdas/mosaik-studio/releases/latest/download/Mosaik-Studio-Windows.zip) herunterladen und entpacken.
 2. `Mosaik Studio.exe` doppelklicken. Es ist keine Installation nötig.
 
 Die App öffnet sich in einem eigenen Fenster und nutzt dafür Microsoft Edge, das in Windows bereits enthalten ist.
@@ -65,7 +65,7 @@ Die App öffnet sich in einem eigenen Fenster und nutzt dafür Microsoft Edge, d
 
 ### Mac (und alle anderen Systeme)
 
-1. `Mosaik-Studio-Mac.zip` herunterladen und entpacken.
+1. [Mosaik-Studio-Mac.zip](https://github.com/tobimachtdas/mosaik-studio/releases/latest/download/Mosaik-Studio-Mac.zip) herunterladen und entpacken.
 2. `Mosaik Studio.html` mit **Google Chrome** oder **Microsoft Edge** öffnen (Rechtsklick, „Öffnen mit“).
 
 Safari wurde nicht getestet. Grundfunktionen sollten laufen, für Gesichtserkennung und KI-Hochskalierung wird Chrome empfohlen.
