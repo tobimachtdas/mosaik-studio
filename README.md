@@ -63,7 +63,17 @@ Die App öffnet sich in einem eigenen Fenster und nutzt dafür Microsoft Edge, d
 
 > Beim ersten Start kann Windows melden: „Der Computer wurde durch Windows geschützt“. Das liegt daran, dass die EXE nicht kostenpflichtig signiert ist. Klicke auf **Weitere Informationen** und dann **Trotzdem ausführen**. Wer lieber ganz ohne EXE arbeitet, nutzt die HTML-Datei aus dem Mac-Paket, sie funktioniert auch unter Windows.
 
-### Mac (und alle anderen Systeme)
+### Mac: App im DMG (Intel und Apple Silicon)
+
+1. [Mosaik-Studio-Mac-Universal.dmg](https://github.com/tobimachtdas/mosaik-studio/releases/latest/download/Mosaik-Studio-Mac-Universal.dmg) herunterladen und öffnen.
+2. **Mosaik Studio.app** in den Programme-Ordner ziehen und starten.
+3. Der native Starter öffnet die eingebettete App lokal in **Google Chrome** oder **Microsoft Edge**. Einer dieser Browser muss installiert sein.
+
+Die App enthält einen universellen Starter für Intel und Apple Silicon. Build, eingebettete HTML-Datei und DMG wurden auf macOS-Runnern beider Architekturen geprüft. Ein vollständiger Fotobuch-Test auf beiden Mac-Typen wurde nicht durchgeführt.
+
+**Signierung:** Die Mac-App ist nur ad-hoc signiert, nicht mit einer Apple Developer ID signiert und nicht von Apple notarisiert. Gatekeeper kann den ersten Start blockieren. Falls du dem Download vertraust, kannst du die App je nach macOS-Version unter **Systemeinstellungen → Datenschutz & Sicherheit** freigeben. Alternativ nutze das HTML-Paket unten.
+
+### Mac, Windows und Linux: HTML-Paket ohne Starter
 
 1. [Mosaik-Studio-Mac.zip](https://github.com/tobimachtdas/mosaik-studio/releases/latest/download/Mosaik-Studio-Mac.zip) herunterladen und entpacken.
 2. `Mosaik Studio.html` mit **Google Chrome** oder **Microsoft Edge** öffnen (Rechtsklick, „Öffnen mit“).
@@ -93,6 +103,8 @@ Die Windows-EXE ist ein kleiner Starter in C#, der die HTML-Datei enthält und s
 ```bat
 launcher\build.bat
 ```
+
+Der Mac-Starter lässt sich auf macOS mit Xcode Command Line Tools über `bash launcher/macos/build.sh` bauen. Der Workflow [Mac-DMG bauen und prüfen](.github/workflows/macos-dmg.yml) prüft den Build auf Intel und Apple Silicon.
 
 ## Lizenz
 
