@@ -16,6 +16,10 @@
 
 ---
 
+![Mosaik Studio mit drei Fotobuchseiten und 30 künstlichen Landschaftsmotiven](docs/screenshots/mosaik-studio-vorschau.png)
+
+*Echter Screenshot der laufenden App mit eigens gezeichneten, unpersönlichen Beispielmotiven. Keine privaten Fotos.*
+
 ## Warum Mosaik Studio
 
 Fotobücher werden pro Seite bezahlt. Die automatischen Layouts vieler Anbieter lassen großzügige Ränder und Abstände und setzen nur wenige Fotos auf eine Seite. Bei vielen Bildern braucht das Buch dadurch schnell doppelt so viele Seiten.
