@@ -16,7 +16,7 @@ for architecture in x86_64 arm64; do
         -framework AppKit launcher/macos/Launcher.swift -o "$work_dir/$architecture"
 done
 xcrun lipo -create "$work_dir/x86_64" "$work_dir/arm64" -output "$app/Contents/MacOS/MosaikStudio"
-xcrun lipo -verify_arch x86_64 arm64 "$app/Contents/MacOS/MosaikStudio"
+xcrun lipo "$app/Contents/MacOS/MosaikStudio" -verify_arch x86_64 arm64
 plutil -lint "$app/Contents/Info.plist"
 codesign --force --sign - "$app"
 codesign --verify --deep --strict --verbose=2 "$app"
