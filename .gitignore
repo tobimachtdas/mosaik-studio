@@ -1,0 +1,51 @@
+# Dependencies and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+.aws/
+.ssh/
+.codex/
+.agents/
+.vscode/
+.idea/
+
+# Personal photos, drafts, exports and release packages
+Demo-Bilder/
+_original/
+Veröffentlichung/
+release/
+exports/
+output/
+Mosaik_Seiten*/
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.mp4
+*.zip
+*.pdf
+
+# Built launcher and generated files
+launcher/*.exe
+bin/
+obj/
+dist/
+build/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
